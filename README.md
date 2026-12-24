@@ -1,3 +1,8 @@
-# LinkScope Releases
+LinkScope 数据采集工作台
 
-Velopack installer and update packages.
+1、可通过RS232、RS485以及网口连接下位机，实时接收下位机发送的数据并实时显示波形。
+2、支持Modbus RTU 03/04读取与06/16写入。
+3、可实时保存报文到本地；
+
+
+该软件为方便本人开发测试，通过AI协助完成，如有需要改进的地方欢迎指正！
